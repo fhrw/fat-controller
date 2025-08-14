@@ -1,0 +1,8 @@
+.direnv
+dist-newstyle
+.envrc
+flake.lock
+flake.nix
+.envrc
+flake.nix
+flake.lock
